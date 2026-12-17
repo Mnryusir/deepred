@@ -1,8 +1,8 @@
 {
  "who": "local",
- "ts": "2026-12-17T21:43:34+08:00",
- "vital_state": "ok",
+ "ts": "2026-12-17T21:53:34+08:00",
+ "vital_state": "recovering",
  "peer": "cloud",
- "peer_heartbeat": "HB 21:41:51 35",
+ "peer_heartbeat": "HB 21:52:53 74",
  "host": "windows"
 }
