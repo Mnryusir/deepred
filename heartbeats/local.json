@@ -1,7 +1,7 @@
 {
  "who": "local",
- "ts": "2026-12-17T21:53:34+08:00",
- "vital_state": "recovering",
+ "ts": "2026-12-17T21:58:34+08:00",
+ "vital_state": "takeover",
  "peer": "cloud",
  "peer_heartbeat": "HB 21:52:53 74",
  "host": "windows"
